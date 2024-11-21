@@ -1,6 +1,6 @@
 ### New Blocks
 
-Stacked Blocks introduces a way to compress common blocks into denser versions, saving valuable inventory space. If you have a simple chest, you can save up to 13,834 items. This will allow you to save valuable inventory space, organize your chests more efficiently and spend more time in the mine, or the nether, without having to worry about your inventory.
+Stacked Blocks introduces a way to compress common blocks into denser versions, saving valuable inventory space. If you have a simple chest, you can save up to 13,82``4 items. This will allow you to save valuable inventory space, organize your chests more efficiently and spend more time in the mine, or the nether, without having to worry about your inventory.
 
 Here are some blocks that you can compress:
 
