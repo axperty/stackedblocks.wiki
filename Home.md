@@ -11,7 +11,7 @@ This mod introduces a new way to save space in your inventory by crafting compre
 
 ### Quick Links
 
-* [Features](#features) - Learn about the compressed blocks.
-* [Installation](#installation) - How to install Stacked Blocks.
-* [Translations](#translations) - Help translate the mod.
-* [Help](#help) - Have any questions or need help?
+* [Features](https://github.com/axperty/stackedblocks/wiki/Features) - Learn about the compressed blocks.
+* [Installation](https://github.com/axperty/stackedblocks/wiki/Installation) - How to install Stacked Blocks.
+* [Translations](https://github.com/axperty/stackedblocks/wiki/Translations) - Help translate the mod.
+* [Help](https://github.com/axperty/stackedblocks/wiki/Help) - Have any questions or need help?
