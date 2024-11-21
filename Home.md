@@ -15,3 +15,10 @@ This mod introduces a new way to save space in your inventory by crafting compre
 * [Installation](https://github.com/axperty/stackedblocks/wiki/Installation) - How to install Stacked Blocks.
 * [Translations](https://github.com/axperty/stackedblocks/wiki/Translations) - Help translate the mod.
 * [Help](https://github.com/axperty/stackedblocks/wiki/Help) - Have any questions or need help?
+
+***
+
+### Support Me
+
+If you want to support the development of Minecraft mods, you can [create your own server](https://url-shortener.curseforge.com/p5i2k) or [make a donation through PayPal](https://paypal.me/kevgelhorn). Your contributions are greatly appreciated and help me continue creating and improving these mods. Thank you so much for your support!
+
