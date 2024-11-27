@@ -1,5 +1,4 @@
-
-![Stacked Blocks](https://cdn.modrinth.com/data/UYrNpKJN/images/77fc81f6bd2210b79114a851218de5f4a7d50276.png)
+![Stacked Blocks](https://cdn.modrinth.com/data/UYrNpKJN/images/28fbdff482a08cd94d0873f5bc26922efe5e5e11.png)
 
 ***
 
