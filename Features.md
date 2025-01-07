@@ -18,7 +18,6 @@ Here are some blocks that you can compress:
 * Bricks
 * Melons
 * Pumpkins
-* _More blocks coming soon..._
 
 ## Crafting Recipes
 
@@ -37,7 +36,7 @@ Example:
 
 ## Compatibility with Farmer's Delight
 
-If you have the Farmer's Delight mod installed along with Stacked Blocks in your Minecraft instance, you will be able to craft these blocks using rope, which can be made by using straw or a safety net.
+If you have Farmer's Delight and the Stacked Blocks add-on for Farmer's Delight installed along in your Minecraft instance, you will be able to craft these blocks using rope, which can be made by using straw or a safety net.
 
 Example:
 
