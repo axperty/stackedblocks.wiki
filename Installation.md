@@ -19,9 +19,18 @@ Once you're in any of those mod websites, you have to follow these steps:
 2. Place the downloaded .jar file into your Minecraft mods folder, this folder is located in `AppData/Roaming/.minecraft/mods`, which you can access by pressing `Win + R` and typing `%appdata%`. You can also check [how do I find my Minecraft folder?](https://stickypiston.co/account/knowledgebase/130/How-do-I-find-my-Minecraft-Folder.html)
 3. Launch Minecraft.
 
+## Minecraft: Bedrock Edition
+
+You can download Stacked Blocks for Minecraft: Bedrock Edition exclusively on CurseForge:
+
+| **Mod Name**       | **CurseForge**                                                                 |
+|---------------------|-------------------------------------------------------------------------------|
+| **Stacked Blocks**  | [Download](https://www.curseforge.com/minecraft/mc-mods/stacked-blocks-bedrock) |
+
+
 ## Additional Information
 
-Please note that there is not an official version of Stacked Blocks for Minecraft Bedrock Edition. If you downloaded Stacked Blocks from any other website, like 9Minecraft, please delete the file immediately and [scan your computer for viruses.](https://www.youtube.com/watch?v=aJ37b2-OhH8)
+If you downloaded Stacked Blocks from any other website, like 9Minecraft, please delete the file immediately and [scan your computer for viruses.](https://www.youtube.com/watch?v=aJ37b2-OhH8)
 
 ### Why is it unsafe to download mods from 9Minecraft?
 
