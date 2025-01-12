@@ -21,12 +21,11 @@ Once you're in any of those mod websites, you have to follow these steps:
 
 ## Minecraft: Bedrock Edition
 
-You can download Stacked Blocks for Minecraft: Bedrock Edition exclusively on CurseForge:
+You can download Stacked Blocks for Minecraft: Bedrock Edition exclusively on CurseForge and MCPEDL:
 
-| **Mod Name**       | **CurseForge**                                                                 |
-|---------------------|-------------------------------------------------------------------------------|
-| **Stacked Blocks**  | [Download](https://www.curseforge.com/minecraft/mc-mods/stacked-blocks-bedrock) |
-
+| **Mod Name**       | **CurseForge**                                                                                  | **MCPEDL**                                              |
+|---------------------|------------------------------------------------------------------------------------------------|---------------------------------------------------------|
+| **Stacked Blocks**  | [Download](https://www.curseforge.com/minecraft/mc-mods/stacked-blocks-bedrock)                | [Download](https://mcpedl.com/stacked-blocks-bedrock)   |
 
 ## Additional Information
 
